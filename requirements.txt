@@ -1,0 +1,9 @@
+# Torch versions are intentionally not pinned here because available wheels
+# may differ by Python/Pip environment (e.g., torch==2.2.2 may be unavailable).
+# The code should work with recent compatible torch/torchvision.
+torch
+torchvision
+tqdm==4.66.3
+opencv-python==4.9.0.80
+pillow==12.1.1
+
